@@ -86,7 +86,7 @@ export const TrustedClientsSection = () => {
   };
 
   return (
-    <section className="bg-white overflow-hidden">
+    <section className="py-4 bg-white overflow-hidden">
       <div className="max-w-7xl mx-auto px-6">
         {/* Header */}
         <motion.div

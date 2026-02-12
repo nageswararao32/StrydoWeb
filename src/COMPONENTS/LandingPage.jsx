@@ -23,6 +23,8 @@ import {
   SplitRevealFeatures,} from './Features';
 import WhyChooseDesign1 from './WhyChooseUs';
 import InnovationsDesign1 from './Innvote';
+import AccreditationsDesign1 from './AccreditationsDesign1';
+import AccreditationsDesign2 from './Acc';
 
 const TopBar = () => {
   const navigate = useNavigate();
@@ -159,6 +161,8 @@ const LandingPage = () => {
 
       {/* Tools & Technologies Section */}
       <ToolsSection />
+
+      <AccreditationsDesign2 />
 
       {/* Testimonials Section */}
       <TestimonialsSection />
