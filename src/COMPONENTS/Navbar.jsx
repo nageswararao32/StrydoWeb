@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { ChevronDown, Code, Smartphone, TrendingUp, Cloud, Server, Database, Cpu, Globe, Boxes, Menu, X } from 'lucide-react';
+import { ChevronDown, Code, Smartphone, TrendingUp, Cloud, Server, Database, Cpu, Globe, Boxes, Menu, X, PanelLeftDashedIcon, PanelLeftRightDashed } from 'lucide-react';
 
 const Navbar = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -23,7 +23,7 @@ const Navbar = () => {
     { name: 'IoT Services', path: '/iot-services', icon: Cpu },
     { name: 'Web Development', path: '/web-services', icon: Globe },
     { name: 'App Development', path: '/app-services', icon: Smartphone },
-    { name: 'Cloud Services', path: '/awsCloud-services', icon: Cloud },
+    { name: 'UI/UX Design', path: '/uiux-services', icon: PanelLeftRightDashed },
     { name: 'AWS Services', path: '/awsCloud-services', icon: Server },
     { name: 'Docker', path: '/docker-services', icon: Boxes },
     { name: 'DevOps', path: '/devOps-services', icon: Code }

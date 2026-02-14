@@ -10,6 +10,7 @@ import AwsServ from './COMPONENTS/AwsServ';
 import DockerServ from './COMPONENTS/DockerServ';
 import Contact from './COMPONENTS/Contact';
 import DevOpsServ from './COMPONENTS/DevOpsServ';
+import UIUXServices from './COMPONENTS/UiUxServices';
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
         <Route path="/docker-services" element={<DockerServ />} />
         <Route path='/devOps-services' element={<DevOpsServ />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path='/uiux-services' element={<UIUXServices /> } />
       </Routes>
     </Router>
   );

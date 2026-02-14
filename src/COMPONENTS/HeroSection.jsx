@@ -1,4 +1,4 @@
-/*
+
 import React, { useState, useEffect } from 'react';
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
@@ -291,13 +291,13 @@ const HeroDesign4 = () => {
 
 export default HeroDesign4;
 
-*/
+
+/*
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import { ArrowRight, CheckCircle, Award, TrendingUp } from 'lucide-react';
 
-// HERO DESIGN 1: Minimalist Split Screen with Background - Refined & Sophisticated
 const HeroDesign1 = () => {
   const navigate = useNavigate();
 
@@ -311,20 +311,17 @@ const HeroDesign1 = () => {
   return (
     <section className="relative min-h-screen flex items-center bg-gray-50 pt-20 overflow-hidden">
       
-      {/* Background Image with Strong Overlay */}
       <div className="absolute inset-0 z-0">
         <div 
           className="w-full h-full bg-cover bg-center"
           style={{
-            backgroundImage: 'url(https://images.unsplash.com/photo-1497366216548-37526070297c?w=1920&q=80)',
+            backgroundImage: 'url(https://media.istockphoto.com/id/2233679882/photo/two-young-adult-programmers-discussing-code-on-laptop-in-office.jpg?s=612x612&w=0&k=20&c=9xQR2CAmc3PH0lnOAghGwedXAY5rnKDTUolLqp73fd4=)',
           }}
         >
-          {/* Strong white overlay for text visibility on gray-50 */}
           <div className="absolute inset-0 bg-gray-50/98" />
         </div>
       </div>
 
-      {/* Subtle Grid Background */}
       <div className="absolute inset-0 z-0 opacity-20">
         <div className="absolute inset-0" 
           style={{
@@ -338,13 +335,12 @@ const HeroDesign1 = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full py-16 md:py-24">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           
-          {/* Left Content */}
           <motion.div
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, ease: "easeOut" }}
           >
-            {/* Eyebrow */}
+         
             <motion.div
               initial={{ opacity: 0, x: -20 }}
               animate={{ opacity: 1, x: 0 }}
@@ -357,7 +353,6 @@ const HeroDesign1 = () => {
               </span>
             </motion.div>
 
-            {/* Main Heading */}
             <motion.h1
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -368,7 +363,6 @@ const HeroDesign1 = () => {
               <span className="block font-semibold mt-3">Digital Future</span>
             </motion.h1>
 
-            {/* Description */}
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -378,7 +372,6 @@ const HeroDesign1 = () => {
               Enterprise-grade software solutions, innovative applications, and scalable cloud services engineered for sustainable business growth.
             </motion.p>
 
-            {/* CTA Buttons */}
             <motion.div
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
@@ -418,7 +411,6 @@ const HeroDesign1 = () => {
               </motion.button>
             </motion.div>
 
-            {/* Trust Indicators */}
             <motion.div
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -453,8 +445,6 @@ const HeroDesign1 = () => {
               </motion.div>
             </motion.div>
           </motion.div>
-
-          {/* Right: Elegant Stats Grid */}
           <motion.div
             initial={{ opacity: 0, x: 30 }}
             animate={{ opacity: 1, x: 0 }}
@@ -478,7 +468,6 @@ const HeroDesign1 = () => {
                     {stat.label}
                   </div>
                   
-                  {/* Accent Line */}
                   <motion.div
                     className="h-0.5 bg-gray-900 mt-6"
                     initial={{ width: 0 }}
@@ -489,7 +478,6 @@ const HeroDesign1 = () => {
               ))}
             </div>
 
-            {/* Decorative Element */}
             <motion.div
               initial={{ scaleX: 0 }}
               animate={{ scaleX: 1 }}
@@ -499,7 +487,6 @@ const HeroDesign1 = () => {
             />
           </motion.div>
 
-          {/* Mobile Stats - Below content */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -527,7 +514,6 @@ const HeroDesign1 = () => {
         </div>
       </div>
 
-      {/* Floating Elements - Subtle */}
       <motion.div
         className="hidden xl:block absolute top-1/4 right-1/4 w-2 h-2 bg-gray-900 rounded-full"
         animate={{
@@ -549,3 +535,4 @@ const HeroDesign1 = () => {
 };
 
 export default HeroDesign1;
+*/

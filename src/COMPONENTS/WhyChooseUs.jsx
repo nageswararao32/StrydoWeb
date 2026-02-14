@@ -438,8 +438,9 @@ const GridCard = ({ icon: Icon, title, description, stats, index, inView }) => {
 };
 
 export default WhyChooseDesign2;
-*/
 
+
+*/
 /*
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
